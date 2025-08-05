@@ -1,0 +1,65 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fafbfc;
+  margin: 0;
+  padding: 30px;
+}
+h1 { text-align: center; margin-bottom: 18px; }
+.dashboard {
+  display: flex;
+  max-width: 1200px;
+  margin: auto;
+  gap: 36px;
+}
+#sidebar {
+  width: 270px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 1px 12px #ddd;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.tabs .tab { border-bottom: 1px solid #ddd; }
+.tab-button {
+  width: 100%;
+  background: #1976d2;
+  border: none;
+  color: white;
+  font-size: 1.1em;
+  padding: 10px 14px;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 5px;
+  outline: none;
+}
+.tab-button:hover { background: #004a86; }
+.tab-content { display: none; padding: 10px 8px 8px 14px; }
+.tab-content.expanded { display: block; }
+.dropdown-list {
+  list-style: none; padding-left: 0; margin-top: 8px;
+  max-height: 260px; overflow-y: auto;
+}
+.dropdown-list li { padding: 6px 2px; border-bottom: 1px solid #eee; font-size: 0.95em; }
+.dropdown-list li:last-child { border-bottom: none; }
+.dropdown-list li:hover { background: #f0f4ff; }
+#totalInvestment, #cashValue { font-weight: bold; margin-bottom: 10px; font-size: 1.1em; }
+
+.main-panel { flex: 1 1 auto; }
+
+section { margin-bottom: 28px; background: #fff; border-radius: 10px; padding: 18px 22px; box-shadow: 0 1px 10px #eee; }
+#ranges button { margin: 0 5px; padding: 4px 18px; border: none; background: #1976d2; color: #fff; border-radius: 20px; cursor: pointer; }
+#ranges button.active { background: #003c73; }
+
+.pie-drill-section { display: flex; align-items: flex-start; gap: 0px; }
+.pie-container { flex-shrink: 0; width: 270px; text-align: center; }
+#pieChart { margin: 0 auto; display:block; box-shadow: 0 3px 18px rgba(20,40,90,0.14), 0 1px 2px #1976d2; border-radius: 12px; background:linear-gradient(190deg,#e8f0fa 60%,#a4bbde 100%); }
+#pieLegend { display: flex; flex-wrap: wrap; margin-top: 12px; justify-content:center;}
+.pie-label { margin-right: 18px; font-size:13px; display: flex; align-items: center; cursor: pointer;}
+.pie-label span { display: inline-block; width: 13px; height: 13px; border-radius: 50%; margin-right: 6px; box-shadow:0 2px 5px #aaa; }
+.drilldown-container { flex: 1; min-width:220px; padding-left:0;}
+#sectorDetails table { border-collapse: collapse; width: 92%; margin: 12px auto; }
+#sectorDetails th, #sectorDetails td { border: 1px solid #eee; padding: 7px 13px;}
+#sectorDetails th { background: #2186ef; color: #fff; }
+canvas { background: #fff; border: 1px solid #dde; border-radius: 4px; }

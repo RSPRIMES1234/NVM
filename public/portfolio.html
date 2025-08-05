@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portfolio Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <h1>US Equity Portfolio Dashboard</h1>
+  <div class="dashboard">
+    <aside id="sidebar">
+      <div class="tabs">
+        <div class="tab" id="tab-major">
+          <button class="tab-button active">Major Holdings ▼</button>
+          <div class="tab-content expanded" id="majorContent">
+            <div id="totalInvestment">Total Investment: $0.00</div>
+            <ul id="majorStocks" class="dropdown-list"></ul>
+          </div>
+        </div>
+        <div class="tab" id="tab-watchlist">
+          <button class="tab-button">Watchlist ▼</button>
+          <div class="tab-content" id="watchlistContent">
+            <ul id="watchlistStocks" class="dropdown-list"></ul>
+          </div>
+        </div>
+        <div class="tab" id="tab-manager">
+          <button class="tab-button">Portfolio Manager ▼</button>
+          <div class="tab-content" id="managerContent">
+            <p><strong>Cash Available:</strong> $<span id="cashValue">00,000.00</span></p>
+            <p><em>Portfolio editing soon.</em></p>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <section>
+        <h2>Portfolio Value</h2>
+        <div id="ranges">
+          <button data-range="week">1W</button>
+          <button data-range="month">1M</button>
+          <button data-range="year" class="active">1Y</button>
+        </div>
+        <canvas id="mainChart" width="820" height="300"></canvas>
+      </section>
+      <section class="pie-drill-section">
+        <div class="pie-container">
+          <h2>Sector Allocation</h2>
+          <canvas id="pieChart" width="260" height="170"></canvas>
+          <div id="pieLegend"></div>
+        </div>
+        <div class="drilldown-container">
+          <div id="sectorDetails" style="margin-left:18px;"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="portfolio.js"></script>
+</body>
+</html>
